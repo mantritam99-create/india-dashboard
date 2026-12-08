@@ -946,13 +946,13 @@
   "distance_to_trip": [
     {
       "name": "USD/INR",
-      "current": 92.71499633789062,
+      "current": 92.5250015258789,
       "floor": 83,
       "level": 100,
       "unit": "",
       "trips_when": "above",
       "note": "rupee crisis zone (tuned from 90; spot ~96)",
-      "fill": 0.571,
+      "fill": 0.56,
       "tripped": false
     },
     {
@@ -990,13 +990,13 @@
     },
     {
       "name": "India VIX",
-      "current": 15.0600004196167,
+      "current": 14.432499885559082,
       "floor": 11,
       "level": 25,
       "unit": "",
       "trips_when": "above",
       "note": "volatility regime break",
-      "fill": 0.29,
+      "fill": 0.245,
       "tripped": false
     },
     {
@@ -1012,13 +1012,13 @@
     },
     {
       "name": "Brent crude (USD)",
-      "current": 89.36000061035156,
+      "current": 90.72000122070312,
       "floor": 65,
       "level": 100,
       "unit": "",
       "trips_when": "above",
       "note": "oil import shock",
-      "fill": 0.696,
+      "fill": 0.735,
       "tripped": false
     }
   ],
@@ -1060,18 +1060,18 @@
   "analogs": [
     {
       "period": "2012-12",
-      "similarity": 95
-    },
-    {
-      "period": "2024-01",
       "similarity": 94
     },
     {
-      "period": "2014-05",
-      "similarity": 93
+      "period": "2024-06",
+      "similarity": 94
     },
     {
       "period": "2013-01",
+      "similarity": 92
+    },
+    {
+      "period": "2014-07",
       "similarity": 92
     }
   ],
@@ -1127,7 +1127,7 @@
     {
       "key": "external_currency",
       "label": "External / Currency",
-      "contribution": 13.25
+      "contribution": 13.175
     },
     {
       "key": "macro_stress",
@@ -1142,7 +1142,7 @@
     {
       "key": "sentiment_froth",
       "label": "Sentiment / Froth",
-      "contribution": 7.785
+      "contribution": 7.605
     }
   ],
   "freshness": {
@@ -1172,9 +1172,9 @@
       }
     ]
   },
-  "generated": "2026-12-08T00:15:28.310814+00:00",
+  "generated": "2026-12-08T22:10:42.240793+00:00",
   "artifact": {
-    "generated_at": "2026-12-08T00:15:28.310814+00:00",
+    "generated_at": "2026-12-08T22:10:42.240793+00:00",
     "market_as_of": "2026-12-08",
     "manual_as_of": "2026-05-31",
     "source_counts": {
@@ -1196,10 +1196,10 @@
     },
     "margin": 21.8,
     "model_version": "india-risk-v2",
-    "source_sha": "d9e4eb9f59a0"
+    "source_sha": "d697f64add54"
   },
-  "composite": 26.9,
-  "composite_raw": 45.5,
+  "composite": 26.7,
+  "composite_raw": 45.2,
   "margin": 21.8,
   "breadth": 0.18,
   "coverage": 1.0,
@@ -1291,7 +1291,7 @@
     {
       "key": "external_currency",
       "label": "External / Currency",
-      "score": 53.0,
+      "score": 52.7,
       "weight": 0.25,
       "weight_used": 0.25,
       "indicators": [
@@ -1303,12 +1303,12 @@
           "direction": "high",
           "source": "market",
           "method": "percentile",
-          "current": 3.2813,
-          "score": 51.5,
+          "current": 3.0696,
+          "score": 49.6,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "spark": [
             59.9,
             64.6,
@@ -1379,8 +1379,8 @@
           "direction": "high",
           "source": "market",
           "method": "percentile",
-          "current": 8285.0121,
-          "score": 93.8,
+          "current": 8393.8683,
+          "score": 94.3,
           "ok": true,
           "stale": false,
           "age_days": null,
@@ -1606,7 +1606,7 @@
     {
       "key": "sentiment_froth",
       "label": "Sentiment / Froth",
-      "score": 51.9,
+      "score": 50.7,
       "weight": 0.15,
       "weight_used": 0.15,
       "indicators": [
@@ -1618,12 +1618,12 @@
           "direction": "high",
           "source": "market",
           "method": "anchor",
-          "current": 15.06,
-          "score": 23.5,
+          "current": 14.4325,
+          "score": 18.7,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "spark": [
             32.7,
             14.7,
@@ -1694,12 +1694,12 @@
           "direction": "high",
           "source": "market",
           "method": "percentile",
-          "current": 2.844,
+          "current": 2.8445,
           "score": 90.5,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "spark": [
             85.6,
             80.9,
@@ -1738,7 +1738,7 @@
       "unit": "",
       "trips_when": "above",
       "note": "rupee crisis zone (tuned from 90; spot ~96)",
-      "value": 92.715,
+      "value": 92.525,
       "tripped": false
     },
     {
@@ -1774,7 +1774,7 @@
       "unit": "",
       "trips_when": "above",
       "note": "volatility regime break",
-      "value": 15.06,
+      "value": 14.4325,
       "tripped": false
     },
     {
@@ -1792,7 +1792,7 @@
       "unit": "",
       "trips_when": "above",
       "note": "oil import shock",
-      "value": 89.36,
+      "value": 90.72,
       "tripped": false
     }
   ],
@@ -1818,13 +1818,13 @@
       "bucket_label": "External / Currency"
     },
     {
-      "name": "GST collections (% YoY)",
-      "score": 20.0,
-      "bucket_label": "Macro Stress"
+      "name": "India VIX",
+      "score": 18.7,
+      "bucket_label": "Sentiment / Froth"
     },
     {
-      "name": "CPI vs RBI 4% target (pp above)",
-      "score": 23.3,
+      "name": "GST collections (% YoY)",
+      "score": 20.0,
       "bucket_label": "Macro Stress"
     }
   ],
@@ -1905,12 +1905,12 @@
       "direction": "high",
       "source": "market",
       "method": "percentile",
-      "current": 3.2813,
-      "score": 51.5,
+      "current": 3.0696,
+      "score": 49.6,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "spark": [
         59.9,
         64.6,
@@ -1981,8 +1981,8 @@
       "direction": "high",
       "source": "market",
       "method": "percentile",
-      "current": 8285.0121,
-      "score": 93.8,
+      "current": 8393.8683,
+      "score": 94.3,
       "ok": true,
       "stale": false,
       "age_days": null,
@@ -2193,12 +2193,12 @@
       "direction": "high",
       "source": "market",
       "method": "anchor",
-      "current": 15.06,
-      "score": 23.5,
+      "current": 14.4325,
+      "score": 18.7,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "spark": [
         32.7,
         14.7,
@@ -2269,12 +2269,12 @@
       "direction": "high",
       "source": "market",
       "method": "percentile",
-      "current": 2.844,
+      "current": 2.8445,
       "score": 90.5,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "spark": [
         85.6,
         80.9,
@@ -2308,14 +2308,14 @@
     {
       "ticker": "^NSEI",
       "name": "Nifty 50",
-      "value": 25921.1992,
-      "chg_12m": -0.7976
+      "value": 25935.3496,
+      "chg_12m": -0.7434
     },
     {
       "ticker": "^NSEBANK",
       "name": "Bank Nifty",
-      "value": 64265.6016,
-      "chg_12m": 7.861
+      "value": 64155.6484,
+      "chg_12m": 7.6765
     }
   ],
   "danger": [
