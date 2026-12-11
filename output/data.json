@@ -911,7 +911,7 @@
       },
       {
         "d": "2026-12",
-        "v": 49.7
+        "v": 49.3
       }
     ],
     "bands": [
@@ -946,13 +946,13 @@
   "distance_to_trip": [
     {
       "name": "USD/INR",
-      "current": 92.427001953125,
+      "current": 92.75749969482422,
       "floor": 83,
       "level": 100,
       "unit": "",
       "trips_when": "above",
       "note": "rupee crisis zone (tuned from 90; spot ~96)",
-      "fill": 0.555,
+      "fill": 0.574,
       "tripped": false
     },
     {
@@ -990,13 +990,13 @@
     },
     {
       "name": "India VIX",
-      "current": 14.432499885559082,
+      "current": 15.147500038146973,
       "floor": 11,
       "level": 25,
       "unit": "",
       "trips_when": "above",
       "note": "volatility regime break",
-      "fill": 0.245,
+      "fill": 0.296,
       "tripped": false
     },
     {
@@ -1012,13 +1012,13 @@
     },
     {
       "name": "Brent crude (USD)",
-      "current": 87.80999755859375,
+      "current": 88.30000305175781,
       "floor": 65,
       "level": 100,
       "unit": "",
       "trips_when": "above",
       "note": "oil import shock",
-      "fill": 0.652,
+      "fill": 0.666,
       "tripped": false
     }
   ],
@@ -1060,14 +1060,14 @@
   "analogs": [
     {
       "period": "2012-12",
+      "similarity": 95
+    },
+    {
+      "period": "2024-01",
       "similarity": 94
     },
     {
-      "period": "2024-06",
-      "similarity": 94
-    },
-    {
-      "period": "2014-07",
+      "period": "2014-05",
       "similarity": 93
     },
     {
@@ -1078,7 +1078,7 @@
   "regime": {
     "label": "Late-cycle / asset-froth",
     "why": "valuations & froth elevated while growth stays resilient",
-    "slope_3m": -16.4
+    "slope_3m": -16.8
   },
   "stress_types": [
     {
@@ -1090,7 +1090,7 @@
     {
       "key": "credit",
       "label": "Credit / currency stress",
-      "score": 41,
+      "score": 42,
       "desc": "rupee, FII flows, reserves, oil, bonds"
     },
     {
@@ -1127,7 +1127,7 @@
     {
       "key": "external_currency",
       "label": "External / Currency",
-      "contribution": 13.125
+      "contribution": 13.275
     },
     {
       "key": "macro_stress",
@@ -1142,7 +1142,7 @@
     {
       "key": "sentiment_froth",
       "label": "Sentiment / Froth",
-      "contribution": 7.605
+      "contribution": 7.815
     }
   ],
   "freshness": {
@@ -1151,7 +1151,7 @@
     "n_total": 22,
     "stale_count": 16,
     "margin": 21.8,
-    "market_asof": "2026-12-10",
+    "market_asof": "2026-12-11",
     "manual_oldest": "2026-05-31",
     "manual_newest": "2026-05-31",
     "confidence": [
@@ -1172,10 +1172,10 @@
       }
     ]
   },
-  "generated": "2026-12-10T01:13:52.163048+00:00",
+  "generated": "2026-12-11T04:02:00.833941+00:00",
   "artifact": {
-    "generated_at": "2026-12-10T01:13:52.163048+00:00",
-    "market_as_of": "2026-12-10",
+    "generated_at": "2026-12-11T04:02:00.833941+00:00",
+    "market_as_of": "2026-12-11",
     "manual_as_of": "2026-05-31",
     "source_counts": {
       "manual": {
@@ -1196,10 +1196,10 @@
     },
     "margin": 21.8,
     "model_version": "india-risk-v2",
-    "source_sha": "3c3e52d6d921"
+    "source_sha": "f53442064cd9"
   },
-  "composite": 26.7,
-  "composite_raw": 45.2,
+  "composite": 26.9,
+  "composite_raw": 45.5,
   "margin": 21.8,
   "breadth": 0.18,
   "coverage": 1.0,
@@ -1230,7 +1230,7 @@
           "score": 44.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1247,7 +1247,7 @@
           "score": 40.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1264,7 +1264,7 @@
           "score": 52.5,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1291,7 +1291,7 @@
     {
       "key": "external_currency",
       "label": "External / Currency",
-      "score": 52.5,
+      "score": 53.1,
       "weight": 0.25,
       "weight_used": 0.25,
       "indicators": [
@@ -1303,12 +1303,12 @@
           "direction": "high",
           "source": "market",
           "method": "percentile",
-          "current": 2.9605,
-          "score": 49.6,
+          "current": 3.3286,
+          "score": 52.3,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "spark": [
             59.9,
             64.6,
@@ -1333,9 +1333,9 @@
             76.0,
             70.7,
             56.1,
-            51.7
+            49.8
           ],
-          "trend": -24.3
+          "trend": -26.2
         },
         {
           "key": "fx_reserves_8w",
@@ -1349,7 +1349,7 @@
           "score": 9.3,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1366,7 +1366,7 @@
           "score": 57.1,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1379,12 +1379,12 @@
           "direction": "high",
           "source": "market",
           "method": "percentile",
-          "current": 8116.0148,
-          "score": 93.5,
+          "current": 8190.4875,
+          "score": 93.8,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "spark": [
             84.4,
             78.8,
@@ -1409,9 +1409,9 @@
             99.1,
             99.7,
             99.4,
-            94.6
+            94.3
           ],
-          "trend": -4.5
+          "trend": -4.8
         },
         {
           "key": "trade_deficit",
@@ -1425,7 +1425,7 @@
           "score": 53.1,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1451,7 +1451,7 @@
           "score": 7.1,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1485,7 +1485,7 @@
           "score": 23.3,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1502,7 +1502,7 @@
           "score": 27.5,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1519,7 +1519,7 @@
           "score": 20.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1545,7 +1545,7 @@
           "score": 0.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1562,7 +1562,7 @@
           "score": 74.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1579,7 +1579,7 @@
           "score": 78.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1596,7 +1596,7 @@
           "score": 39.1,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1606,7 +1606,7 @@
     {
       "key": "sentiment_froth",
       "label": "Sentiment / Froth",
-      "score": 50.7,
+      "score": 52.1,
       "weight": 0.15,
       "weight_used": 0.15,
       "indicators": [
@@ -1618,12 +1618,12 @@
           "direction": "high",
           "source": "market",
           "method": "anchor",
-          "current": 14.4325,
-          "score": 18.7,
+          "current": 15.1475,
+          "score": 24.2,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "spark": [
             32.7,
             14.7,
@@ -1648,9 +1648,9 @@
             11.5,
             25.4,
             32.0,
-            18.7
+            19.4
           ],
-          "trend": 7.2
+          "trend": 7.9
         },
         {
           "key": "adv_decl",
@@ -1664,7 +1664,7 @@
           "score": 35.7,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1681,7 +1681,7 @@
           "score": 58.0,
           "ok": true,
           "stale": true,
-          "age_days": 193,
+          "age_days": 194,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1694,12 +1694,12 @@
           "direction": "high",
           "source": "market",
           "method": "percentile",
-          "current": 2.8378,
+          "current": 2.8511,
           "score": 90.5,
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "spark": [
             85.6,
             80.9,
@@ -1738,7 +1738,7 @@
       "unit": "",
       "trips_when": "above",
       "note": "rupee crisis zone (tuned from 90; spot ~96)",
-      "value": 92.427,
+      "value": 92.7575,
       "tripped": false
     },
     {
@@ -1774,7 +1774,7 @@
       "unit": "",
       "trips_when": "above",
       "note": "volatility regime break",
-      "value": 14.4325,
+      "value": 15.1475,
       "tripped": false
     },
     {
@@ -1792,7 +1792,7 @@
       "unit": "",
       "trips_when": "above",
       "note": "oil import shock",
-      "value": 87.81,
+      "value": 88.3,
       "tripped": false
     }
   ],
@@ -1818,13 +1818,13 @@
       "bucket_label": "External / Currency"
     },
     {
-      "name": "India VIX",
-      "score": 18.7,
-      "bucket_label": "Sentiment / Froth"
-    },
-    {
       "name": "GST collections (% YoY)",
       "score": 20.0,
+      "bucket_label": "Macro Stress"
+    },
+    {
+      "name": "CPI vs RBI 4% target (pp above)",
+      "score": 23.3,
       "bucket_label": "Macro Stress"
     }
   ],
@@ -1841,7 +1841,7 @@
       "score": 44.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1858,7 +1858,7 @@
       "score": 40.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1875,7 +1875,7 @@
       "score": 52.5,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1905,12 +1905,12 @@
       "direction": "high",
       "source": "market",
       "method": "percentile",
-      "current": 2.9605,
-      "score": 49.6,
+      "current": 3.3286,
+      "score": 52.3,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "spark": [
         59.9,
         64.6,
@@ -1935,9 +1935,9 @@
         76.0,
         70.7,
         56.1,
-        51.7
+        49.8
       ],
-      "trend": -24.3
+      "trend": -26.2
     },
     {
       "key": "fx_reserves_8w",
@@ -1951,7 +1951,7 @@
       "score": 9.3,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1968,7 +1968,7 @@
       "score": 57.1,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1981,12 +1981,12 @@
       "direction": "high",
       "source": "market",
       "method": "percentile",
-      "current": 8116.0148,
-      "score": 93.5,
+      "current": 8190.4875,
+      "score": 93.8,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "spark": [
         84.4,
         78.8,
@@ -2011,9 +2011,9 @@
         99.1,
         99.7,
         99.4,
-        94.6
+        94.3
       ],
-      "trend": -4.5
+      "trend": -4.8
     },
     {
       "key": "trade_deficit",
@@ -2027,7 +2027,7 @@
       "score": 53.1,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2044,7 +2044,7 @@
       "score": 7.1,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2078,7 +2078,7 @@
       "score": 23.3,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2095,7 +2095,7 @@
       "score": 27.5,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2112,7 +2112,7 @@
       "score": 20.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2129,7 +2129,7 @@
       "score": 0.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2146,7 +2146,7 @@
       "score": 74.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2163,7 +2163,7 @@
       "score": 78.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2180,7 +2180,7 @@
       "score": 39.1,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2193,12 +2193,12 @@
       "direction": "high",
       "source": "market",
       "method": "anchor",
-      "current": 14.4325,
-      "score": 18.7,
+      "current": 15.1475,
+      "score": 24.2,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "spark": [
         32.7,
         14.7,
@@ -2223,9 +2223,9 @@
         11.5,
         25.4,
         32.0,
-        18.7
+        19.4
       ],
-      "trend": 7.2
+      "trend": 7.9
     },
     {
       "key": "adv_decl",
@@ -2239,7 +2239,7 @@
       "score": 35.7,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2256,7 +2256,7 @@
       "score": 58.0,
       "ok": true,
       "stale": true,
-      "age_days": 193,
+      "age_days": 194,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2269,12 +2269,12 @@
       "direction": "high",
       "source": "market",
       "method": "percentile",
-      "current": 2.8378,
+      "current": 2.8511,
       "score": 90.5,
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "spark": [
         85.6,
         80.9,
@@ -2308,14 +2308,14 @@
     {
       "ticker": "^NSEI",
       "name": "Nifty 50",
-      "value": 25963.3496,
-      "chg_12m": -0.6363
+      "value": 25708.3496,
+      "chg_12m": -1.6122
     },
     {
       "ticker": "^NSEBANK",
       "name": "Bank Nifty",
-      "value": 64295.9492,
-      "chg_12m": 7.912
+      "value": 63648.5508,
+      "chg_12m": 6.8254
     }
   ],
   "danger": [
