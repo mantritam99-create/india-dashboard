@@ -998,3 +998,9 @@ trip-wires. The breadth discount is doing exactly its job.
 - buckets: valuation=56.7 / external_currency=52.1 / macro_stress=15.6 / domestic_flows=47.8 / sentiment_froth=51.1
 - trip-wires: 0/7 | live 22/22
 - highest stress: Brent crude, INR-adjusted (93), Midcap / largecap index ratio (91), Earnings yield - 10Y G-sec (pp) (90)
+
+### 2026-12-17 17:01
+- composite (posture) **26.2** +/-21.7 | raw 44.4 | breadth 0.18 | NO CRISIS SIGNAL
+- buckets: valuation=56.7 / external_currency=49.5 / macro_stress=15.6 / domestic_flows=47.8 / sentiment_froth=50.3
+- trip-wires: 0/7 | live 22/22
+- highest stress: Brent crude, INR-adjusted (94), Midcap / largecap index ratio (91), Earnings yield - 10Y G-sec (pp) (90)
