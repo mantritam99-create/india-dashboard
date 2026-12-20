@@ -1151,7 +1151,7 @@
     "n_total": 22,
     "stale_count": 16,
     "margin": 21.7,
-    "market_asof": "2026-12-19",
+    "market_asof": "2026-12-20",
     "manual_oldest": "2026-05-31",
     "manual_newest": "2026-05-31",
     "confidence": [
@@ -1172,10 +1172,10 @@
       }
     ]
   },
-  "generated": "2026-12-19T15:39:43.543826+00:00",
+  "generated": "2026-12-20T15:55:40.550222+00:00",
   "artifact": {
-    "generated_at": "2026-12-19T15:39:43.543826+00:00",
-    "market_as_of": "2026-12-19",
+    "generated_at": "2026-12-20T15:55:40.550222+00:00",
+    "market_as_of": "2026-12-20",
     "manual_as_of": "2026-05-31",
     "source_counts": {
       "manual": {
@@ -1196,7 +1196,7 @@
     },
     "margin": 21.7,
     "model_version": "india-risk-v2",
-    "source_sha": "4df82043af28"
+    "source_sha": "0adf55c65e3d"
   },
   "composite": 26.1,
   "composite_raw": 44.1,
@@ -1230,7 +1230,7 @@
           "score": 44.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1247,7 +1247,7 @@
           "score": 40.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1264,7 +1264,7 @@
           "score": 52.5,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1308,7 +1308,7 @@
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "spark": [
             59.9,
             64.6,
@@ -1349,7 +1349,7 @@
           "score": 9.3,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1366,7 +1366,7 @@
           "score": 57.1,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1384,7 +1384,7 @@
           "ok": true,
           "stale": false,
           "age_days": null,
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "spark": [
             84.4,
             78.8,
@@ -1425,7 +1425,7 @@
           "score": 53.1,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1451,7 +1451,7 @@
           "score": 7.1,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1485,7 +1485,7 @@
           "score": 23.3,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1502,7 +1502,7 @@
           "score": 27.5,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1519,7 +1519,7 @@
           "score": 20.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1545,7 +1545,7 @@
           "score": 0.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1562,7 +1562,7 @@
           "score": 74.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1579,7 +1579,7 @@
           "score": 78.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1596,7 +1596,7 @@
           "score": 39.1,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1664,7 +1664,7 @@
           "score": 35.7,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1681,7 +1681,7 @@
           "score": 58.0,
           "ok": true,
           "stale": true,
-          "age_days": 202,
+          "age_days": 203,
           "date": "2026-05-31",
           "spark": null,
           "trend": null
@@ -1841,7 +1841,7 @@
       "score": 44.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1858,7 +1858,7 @@
       "score": 40.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1875,7 +1875,7 @@
       "score": 52.5,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1910,7 +1910,7 @@
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "spark": [
         59.9,
         64.6,
@@ -1951,7 +1951,7 @@
       "score": 9.3,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1968,7 +1968,7 @@
       "score": 57.1,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -1986,7 +1986,7 @@
       "ok": true,
       "stale": false,
       "age_days": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "spark": [
         84.4,
         78.8,
@@ -2027,7 +2027,7 @@
       "score": 53.1,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2044,7 +2044,7 @@
       "score": 7.1,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2078,7 +2078,7 @@
       "score": 23.3,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2095,7 +2095,7 @@
       "score": 27.5,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2112,7 +2112,7 @@
       "score": 20.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2129,7 +2129,7 @@
       "score": 0.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2146,7 +2146,7 @@
       "score": 74.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2163,7 +2163,7 @@
       "score": 78.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2180,7 +2180,7 @@
       "score": 39.1,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2239,7 +2239,7 @@
       "score": 35.7,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
@@ -2256,7 +2256,7 @@
       "score": 58.0,
       "ok": true,
       "stale": true,
-      "age_days": 202,
+      "age_days": 203,
       "date": "2026-05-31",
       "spark": null,
       "trend": null
